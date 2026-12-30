@@ -307,7 +307,7 @@ h1, h2, h3 { font-family: "Aptos Display", "Segoe UI Variable", "Segoe UI", sans
 .status.rejected, .status.declined { background: #f4ded9; color: #812c24; }
 .notice { border-radius: 0 6px 6px 0; }
 
-/* BriefReady's orbit: a fast, CSS-only product story instead of a heavy 3D payload. */
+/* Unvague's orbit: a fast, CSS-only product story instead of a heavy 3D payload. */
 .landing-page {
   --night: #142620;
   min-height: 100vh;
