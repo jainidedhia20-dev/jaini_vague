@@ -186,7 +186,7 @@
   };
   Object.keys(workflowCopy).forEach(language => Object.assign(copy[language], workflowCopy[language]));
   Object.keys(detailCopy).forEach(language => Object.assign(copy[language], detailCopy[language]));
-  window.BriefReadyI18n = {
+  window.UnvagueI18n = {
     translate(text, language) {
       const clean = text.replace(/\u00a0/g, " ").replace(/\s+/g, " ").trim();
       const dictionary = copy[language];
